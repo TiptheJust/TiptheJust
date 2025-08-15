@@ -1,4 +1,14 @@
-## Hi there 👋
+## Tip Here
+
+- 🔭 I’m currently working on myself
+- 🌱 I’m currently learning about GenAI and LLM
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: Discord: Just_the_tip23
+- 😄 Pronouns: He's/Him
+- ⚡ Fun fact I'm an ironworker trying to not be
+
 
 <!--
 **TiptheJust/TiptheJust** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
